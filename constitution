@@ -1,0 +1,129 @@
+# Project Constitution
+
+## Core Principles
+
+This constitution establishes the fundamental principles and standards that guide all development decisions in this project.
+
+## Code Quality Standards
+
+### Code Style and Structure
+- **Consistency First**: All code must follow established conventions and patterns within the codebase
+- **Readable Code**: Code should be self-documenting with clear variable names, function names, and structure
+- **Single Responsibility**: Functions and classes should have one clear purpose and responsibility
+- **DRY Principle**: Avoid code duplication; extract common functionality into reusable components
+- **Error Handling**: All error conditions must be handled gracefully with appropriate logging and user feedback
+
+### Code Review Requirements
+- **Mandatory Reviews**: No code reaches production without peer review
+- **Review Criteria**: Reviews must check for functionality, readability, performance, and adherence to standards
+- **Documentation**: Complex logic must include inline comments and documentation
+- **Refactoring**: Continuous improvement through regular refactoring is encouraged and expected
+
+## Testing Standards
+
+### Test Coverage Requirements
+- **Minimum Coverage**: 80% code coverage for all new features
+- **Critical Path Coverage**: 100% coverage for business-critical functionality
+- **Test Types**: Unit tests, integration tests, and end-to-end tests are all required
+
+### Testing Practices
+- **Test-Driven Development**: Write tests before implementation when feasible
+- **Test Isolation**: Tests must be independent and not rely on external state
+- **Clear Test Names**: Test names should clearly describe what is being tested and expected outcome
+- **Fast Execution**: Unit tests should run quickly to enable frequent execution
+- **Reliable Tests**: Tests must be deterministic and not flaky
+
+### Test Organization
+- **Test Structure**: Follow consistent naming and organization patterns
+- **Test Data**: Use fixtures and factories for test data management
+- **Mocking Strategy**: Mock external dependencies appropriately
+- **Performance Tests**: Include performance regression tests for critical paths
+
+## User Experience Consistency
+
+### Design System Adherence
+- **Component Library**: Use established design system components consistently
+- **Visual Consistency**: Maintain consistent colors, typography, spacing, and animations
+- **Interaction Patterns**: Follow established UX patterns for similar interactions
+- **Accessibility**: All interfaces must meet WCAG 2.1 AA standards
+
+### User Interface Standards
+- **Responsive Design**: All interfaces must work across devices and screen sizes
+- **Loading States**: Provide clear feedback during loading and processing
+- **Error Messages**: Display helpful, actionable error messages to users
+- **Progressive Enhancement**: Build features that work without JavaScript and enhance with it
+
+### User Feedback and Validation
+- **User Testing**: Regular user testing and feedback collection
+- **Analytics**: Track user behavior to identify pain points and opportunities
+- **Iteration**: Continuously improve based on user feedback and data
+- **Documentation**: Maintain up-to-date user documentation and help resources
+
+## Performance Requirements
+
+### Response Time Standards
+- **Page Load**: Initial page load must complete within 2 seconds on 3G connection
+- **API Response**: API responses must return within 500ms for 95% of requests
+- **User Interactions**: UI interactions must respond within 100ms
+- **Database Queries**: Database queries should complete within 200ms average
+
+### Resource Optimization
+- **Bundle Size**: JavaScript bundles must be optimized and code-split appropriately
+- **Image Optimization**: All images must be compressed and served in appropriate formats
+- **Caching Strategy**: Implement effective caching at all levels (browser, CDN, server)
+- **Lazy Loading**: Non-critical resources should be loaded on-demand
+
+### Monitoring and Metrics
+- **Performance Monitoring**: Continuous monitoring of key performance metrics
+- **Error Tracking**: Real-time error tracking and alerting
+- **Performance Budgets**: Set and enforce performance budgets for key metrics
+- **Regular Audits**: Periodic performance audits and optimization efforts
+
+## Development Workflow
+
+### Version Control
+- **Branching Strategy**: Use feature branches and require pull requests
+- **Commit Messages**: Write clear, descriptive commit messages
+- **Code History**: Maintain clean, readable git history
+
+### Continuous Integration
+- **Automated Testing**: All tests must pass before merging
+- **Build Validation**: Code must build successfully in CI environment
+- **Security Scanning**: Automated security vulnerability scanning
+- **Quality Gates**: Enforce quality metrics before deployment
+
+### Documentation Requirements
+- **Code Documentation**: Document complex algorithms and business logic
+- **API Documentation**: Maintain up-to-date API documentation
+- **Setup Instructions**: Clear instructions for project setup and development
+- **Architecture Decisions**: Document significant architectural decisions and rationale
+
+## Security and Compliance
+
+### Security Standards
+- **Input Validation**: Validate and sanitize all user inputs
+- **Authentication**: Implement secure authentication and session management
+- **Authorization**: Proper access controls and permission checks
+- **Data Protection**: Encrypt sensitive data at rest and in transit
+
+### Privacy and Compliance
+- **Data Minimization**: Collect only necessary user data
+- **Consent Management**: Proper consent mechanisms for data collection
+- **Audit Trail**: Maintain logs for security and compliance auditing
+- **Regular Updates**: Keep dependencies and security measures up to date
+
+## Enforcement and Evolution
+
+### Adherence
+- **Code Reviews**: Constitution principles are enforced through code reviews
+- **Automated Checks**: Use linting, testing, and CI/CD to enforce standards
+- **Team Training**: Regular training on constitution principles and updates
+
+### Evolution
+- **Regular Review**: Constitution should be reviewed and updated quarterly
+- **Team Input**: All team members can propose changes and improvements
+- **Continuous Improvement**: Adapt principles based on project evolution and learning
+
+---
+
+*This constitution is a living document that evolves with our project and team. All team members are responsible for upholding these principles and contributing to their continuous improvement.*
